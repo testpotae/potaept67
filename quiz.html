@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Quiz Challenge</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .quiz-container {
+            max-width: 800px;
+            margin: 100px auto 50px;
+            padding: 2rem;
+            position: relative;
+        }
+
+        .progress-bar-bg {
+            width: 100%;
+            height: 10px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 5px;
+            margin-top: 1rem;
+            overflow: hidden;
+        }
+
+        .progress-bar-fill {
+            height: 100%;
+            width: 0%;
+            background: var(--gradient-main);
+            transition: width 0.3s ease;
+        }
+
+        .option-btn {
+            display: block;
+            width: 100%;
+            padding: 1rem;
+            margin: 1rem 0;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: white;
+            text-align: left;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-family: var(--font-thai);
+            font-size: 1.1rem;
+        }
+
+        .option-btn:hover {
+            background: rgba(0, 242, 255, 0.1);
+            border-color: var(--primary-neon);
+        }
+
+        .option-btn.correct {
+            background: rgba(0, 255, 128, 0.2);
+            border-color: #00ff80;
+        }
+
+        .option-btn.wrong {
+            background: rgba(255, 0, 85, 0.2);
+            border-color: #ff0055;
+        }
+
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">AI <span>Edu</span></a>
+        <div class="nav-links">
+            <a href="index.html#hero">หน้าแรก</a>
+            <a href="index.html#topics">บทเรียน</a>
+            <a href="quizzes.html">แบบทดสอบ</a>
+            <a href="contact.html">ติดต่อ</a>
+        </div>
+    </nav>
+
+    <div class="quiz-container">
+        <!-- Start Screen -->
+        <div id="start-screen" class="glass-card" style="text-align: center;">
+            <h1 id="quiz-title">กำลังโหลด...</h1>
+            <p style="margin: 1rem 0; color: var(--text-dim);">ทดสอบความรู้ของคุณ จำนวน 20 ข้อ</p>
+            <button id="start-btn" class="btn">เริ่มทำแบบทดสอบ</button>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="glass-card hidden">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 1rem;">
+                <span id="question-count">คำถามที่ 1/20</span>
+                <span id="score-display">คะแนน: 0</span>
+            </div>
+            <h2 id="question-text" style="font-size: 1.5rem; min-height: 80px;">กำลังโหลดคำถาม...</h2>
+
+            <div id="options-container">
+                <!-- Options injected here -->
+            </div>
+
+            <div class="progress-bar-bg">
+                <div id="progress-bar" class="progress-bar-fill"></div>
+            </div>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-screen" class="glass-card hidden" style="text-align: center;">
+            <i class="fa-solid fa-trophy" style="font-size: 4rem; color: #ffd700; margin-bottom: 1rem;"></i>
+            <h2>ทำแบบทดสอบสำเร็จ!</h2>
+            <p id="final-score" style="font-size: 2rem; margin: 1rem 0; font-weight: bold;">คะแนนรวม: 18/20</p>
+            <p id="feedback-text" style="color: var(--text-dim); margin-bottom: 2rem;">เยี่ยมมาก!</p>
+
+            <a href="quizzes.html" class="btn">กลับหน้ารวมแบบทดสอบ</a>
+            <button onclick="location.reload()" class="btn" style="margin-left: 1rem;">ลองอีกครั้ง</button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="quiz-data.js"></script>
+    <script src="quiz.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</body>
+
+</html>

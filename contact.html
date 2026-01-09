@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ติดต่อเรา - AI Edu</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            color: #fff;
+            font-family: var(--font-thai);
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            outline: none;
+            border-color: var(--primary-neon);
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .contact-info-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1.5rem;
+            color: var(--text-dim);
+        }
+
+        .contact-info-item i {
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(0, 242, 255, 0.1);
+            border-radius: 50%;
+            margin-right: 1rem;
+            color: var(--primary-neon);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">AI <span>Edu</span></a>
+        <div class="nav-links">
+            <a href="index.html">หน้าแรก</a>
+            <a href="index.html#topics">บทเรียน</a>
+            <a href="quizzes.html">แบบทดสอบ</a>
+            <a href="contact.html">ติดต่อ</a>
+        </div>
+    </nav>
+
+    <!-- Hero Content -->
+    <section style="padding-top: 8rem; padding-bottom: 2rem; text-align: center;">
+        <div class="container animate-float">
+            <h1 style="font-size: 3rem; margin-bottom: 1rem;">ติดต่อเรา</h1>
+            <p style="color: var(--text-dim); font-size: 1.5rem;">มีข้อสงสัยหรือข้อเสนอแนะ? ติดต่อทีมงานของเราได้ที่นี่
+            </p>
+        </div>
+    </section>
+
+    <!-- Content Section -->
+    <section style="padding-bottom: 4rem;">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: start;">
+                <!-- Contact Info -->
+                <div class="glass-card">
+                    <div style="text-align: center;">
+                        <img src="12.jpg" alt="Profile"
+                            style="width: 200px; height: 200px; object-fit: cover; border-radius: 50%; margin-bottom: 2rem; border: 3px solid var(--primary-neon); box-shadow: 0 0 20px rgba(0, 242, 255, 0.2);">
+                    </div>
+                    <h3 style="margin-bottom: 2rem; font-size: 1.5rem;">ช่องทางการติดต่อ</h3>
+
+                    <div class="contact-info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <h4 style="margin-bottom: 0.2rem; color: #fff;">ที่อยู่</h4>
+                            <p>302/39 ซอย 1 ตำบลท่าโพธิ์ อำเภอเมืองพิษณุโลก 65000</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <h4 style="margin-bottom: 0.2rem; color: #fff;">อีเมล</h4>
+                            <p>taepatsakorn@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <h4 style="margin-bottom: 0.2rem; color: #fff;">เบอร์โทรศัพท์</h4>
+                            <p>092-831-2411</p>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 2rem;">
+                        <h4 style="margin-bottom: 1rem;">ติดตามเรา</h4>
+                        <div style="display: flex; gap: 1rem;">
+                            <a href="#" style="color: var(--text-dim); font-size: 1.5rem; transition: color 0.3s;"><i
+                                    class="fa-brands fa-facebook"></i></a>
+                            <a href="#" style="color: var(--text-dim); font-size: 1.5rem; transition: color 0.3s;"><i
+                                    class="fa-brands fa-twitter"></i></a>
+                            <a href="#" style="color: var(--text-dim); font-size: 1.5rem; transition: color 0.3s;"><i
+                                    class="fa-brands fa-instagram"></i></a>
+                            <a href="#" style="color: var(--text-dim); font-size: 1.5rem; transition: color 0.3s;"><i
+                                    class="fa-brands fa-linkedin"></i></a>
+                        </div>
+                    </div>
+
+
+                </div>
+
+                <!-- Contact Form -->
+                <div class="glass-card contact-form">
+                    <h3 style="margin-bottom: 2rem; font-size: 1.5rem;">ส่งข้อความถึงเรา</h3>
+                    <form
+                        onsubmit="event.preventDefault(); alert('ขอบคุณสำหรับข้อความของท่าน เราจะติดต่อกลับโดยเร็วที่สุด');">
+                        <div>
+                            <label
+                                style="display: block; margin-bottom: 0.5rem; color: var(--text-dim);">ชื่อ-นามสกุล</label>
+                            <input type="text" placeholder="ระบุชื่อของคุณ" required>
+                        </div>
+                        <div>
+                            <label style="display: block; margin-bottom: 0.5rem; color: var(--text-dim);">อีเมล</label>
+                            <input type="email" placeholder="ระบุอีเมลของคุณ" required>
+                        </div>
+                        <div>
+                            <label
+                                style="display: block; margin-bottom: 0.5rem; color: var(--text-dim);">ข้อความ</label>
+                            <textarea rows="5" placeholder="ระบุข้อความของคุณ" required></textarea>
+                        </div>
+                        <button type="submit" class="btn" style="width: 100%; margin-top: 1rem;">ส่งข้อความ</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="padding: 2rem; text-align: center; border-top: 1px solid rgba(255,255,255,0.05);">
+        <p style="color: var(--text-dim);">© 2026 AI Learning Revolution. Created with Agravity.</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

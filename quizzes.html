@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Challenge Zone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">AI <span>Edu</span></a>
+        <div class="nav-links">
+            <a href="index.html">หน้าแรก</a>
+            <a href="index.html#topics">บทเรียน</a>
+            <a href="quizzes.html" class="active" style="color: var(--primary-neon);">แบบทดสอบ</a>
+            <a href="contact.html">ติดต่อ</a>
+        </div>
+    </nav>
+
+    <!-- Quiz Hub Hero -->
+    <section style="text-align: center; padding-top: 8rem;">
+        <div class="container animate-float">
+            <h1 style="font-size: 3rem;">AI Challenge <span style="color: var(--primary-neon);">Zone</span></h1>
+            <p style="color: var(--text-dim); font-size: 1.2rem; margin-top: 1rem;">
+                ทดสอบความรู้ ต้าท้าประลองปัญญา กับ 6 ภารกิจสุดท้าทาย
+            </p>
+        </div>
+    </section>
+
+    <!-- Quiz Grid -->
+    <section>
+        <div class="container">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+
+                <!-- Quiz 1 -->
+                <div class="glass-card" style="border-top: 3px solid var(--secondary-neon);">
+                    <div
+                        style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem;">
+                        <i class="fa-solid fa-brain" style="font-size: 2rem; color: var(--secondary-neon);"></i>
+                        <span
+                            style="background: rgba(188, 19, 254, 0.2); color: var(--secondary-neon); padding: 0.2rem 0.8rem; border-radius: 20px; font-size: 0.8rem;">Mission
+                            1</span>
+                    </div>
+                    <h3>AI Thinking & Logic</h3>
+                    <p style="color: var(--text-dim); margin-bottom: 1.5rem; font-size: 0.9rem;">
+                        วัดระดับความเข้าใจเรื่องกลไกความคิดของ AI</p>
+                    <a href="quiz.html?topic=logic" class="btn"
+                        style="width: 100%; text-align: center;">เริ่มทำแบบทดสอบ</a>
+                </div>
+
+                <!-- Quiz 2 -->
+                <div class="glass-card" style="border-top: 3px solid var(--primary-neon);">
+                    <div
+                        style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem;">
+                        <i class="fa-solid fa-wand-magic-sparkles"
+                            style="font-size: 2rem; color: var(--primary-neon);"></i>
+                        <span
+                            style="background: rgba(0, 242, 255, 0.2); color: var(--primary-neon); padding: 0.2rem 0.8rem; border-radius: 20px; font-size: 0.8rem;">Mission
+                            2</span>
+                    </div>
+                    <h3>The Master of Prompts</h3>
+                    <p style="color: var(--text-dim); margin-bottom: 1.5rem; font-size: 0.9rem;">ทดสอบสกิลการเขียนคำสั่ง
+                        Prompt ขั้นเทพ</p>
+                    <a href="quiz.html?topic=prompt" class="btn"
+                        style="width: 100%; text-align: center;">เริ่มทำแบบทดสอบ</a>
+                </div>
+
+                <!-- Quiz 3 -->
+                <div class="glass-card" style="border-top: 3px solid var(--secondary-neon);">
+                    <div
+                        style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem;">
+                        <i class="fa-solid fa-school" style="font-size: 2rem; color: var(--secondary-neon);"></i>
+                        <span
+                            style="background: rgba(188, 19, 254, 0.2); color: var(--secondary-neon); padding: 0.2rem 0.8rem; border-radius: 20px; font-size: 0.8rem;">Mission
+                            3</span>
+                    </div>
+                    <h3>Automated Learning Space</h3>
+                    <p style="color: var(--text-dim); margin-bottom: 1.5rem; font-size: 0.9rem;">
+                        ความรู้เรื่องห้องเรียนอัจฉริยะและ IoT</p>
+                    <a href="quiz.html?topic=classroom" class="btn"
+                        style="width: 100%; text-align: center;">เริ่มทำแบบทดสอบ</a>
+                </div>
+
+                <!-- Quiz 4 -->
+                <div class="glass-card" style="border-top: 3px solid var(--primary-neon);">
+                    <div
+                        style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem;">
+                        <i class="fa-solid fa-photo-film" style="font-size: 2rem; color: var(--primary-neon);"></i>
+                        <span
+                            style="background: rgba(0, 242, 255, 0.2); color: var(--primary-neon); padding: 0.2rem 0.8rem; border-radius: 20px; font-size: 0.8rem;">Mission
+                            4</span>
+                    </div>
+                    <h3>Creative Media Generation</h3>
+                    <p style="color: var(--text-dim); margin-bottom: 1.5rem; font-size: 0.9rem;">
+                        ท้าทายจินตนาการกับการสร้างสื่อด้วย AI</p>
+                    <a href="quiz.html?topic=media" class="btn"
+                        style="width: 100%; text-align: center;">เริ่มทำแบบทดสอบ</a>
+                </div>
+
+                <!-- Quiz 5 -->
+                <div class="glass-card" style="border-top: 3px solid var(--secondary-neon);">
+                    <div
+                        style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem;">
+                        <i class="fa-solid fa-compass-drafting"
+                            style="font-size: 2rem; color: var(--secondary-neon);"></i>
+                        <span
+                            style="background: rgba(188, 19, 254, 0.2); color: var(--secondary-neon); padding: 0.2rem 0.8rem; border-radius: 20px; font-size: 0.8rem;">Mission
+                            5</span>
+                    </div>
+                    <h3>Gen-AI Lesson Architect</h3>
+                    <p style="color: var(--text-dim); margin-bottom: 1.5rem; font-size: 0.9rem;">
+                        วัดกึ๋นสถาปนิกออกแบบการสอนยุคใหม่</p>
+                    <a href="quiz.html?topic=architect" class="btn"
+                        style="width: 100%; text-align: center;">เริ่มทำแบบทดสอบ</a>
+                </div>
+
+                <!-- Quiz 6 -->
+                <div class="glass-card" style="border-top: 3px solid var(--primary-neon);">
+                    <div
+                        style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem;">
+                        <i class="fa-solid fa-shield-halved" style="font-size: 2rem; color: var(--primary-neon);"></i>
+                        <span
+                            style="background: rgba(0, 242, 255, 0.2); color: var(--primary-neon); padding: 0.2rem 0.8rem; border-radius: 20px; font-size: 0.8rem;">Mission
+                            6</span>
+                    </div>
+                    <h3>AI Ethics & Citizenship</h3>
+                    <p style="color: var(--text-dim); margin-bottom: 1.5rem; font-size: 0.9rem;">
+                        ความรู้เท่าทันจริยธรรมและความปลอดภัย</p>
+                    <a href="quiz.html?topic=ethics" class="btn"
+                        style="width: 100%; text-align: center;">เริ่มทำแบบทดสอบ</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer style="padding: 2rem; text-align: center; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 4rem;">
+        <p style="color: var(--text-dim);">© 2026 AI Learning Revolution. Created with Agravity.</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
